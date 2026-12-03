@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Story ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe0ec, #fff0f5, #ffd6e7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    color: #9d174d;
+    padding: 20px 0;
+}
+
+.card {
+    background: rgba(255,255,255,0.93);
+    padding: 35px 25px;
+    border-radius: 28px;
+    width: 91%;
+    max-width: 480px;
+    text-align: center;
+    box-shadow: 0 10px 40px #e879a555;
+    position: relative;
+    z-index: 2;
+    animation: appear 0.7s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    color: #db2777;
+    font-size: 29px;
+    margin: 18px 0;
+}
+
+h2 {
+    color: #be185d;
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 16px 0;
+}
+
+.heart {
+    font-size: 55px;
+    animation: beat 1.2s infinite;
+}
+
+.small {
+    color: #ec4899;
+    font-size: 14px;
+}
+
+button {
+    border: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 8px 4px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+.primary {
+    background: #ec4899;
+    color: white;
+}
+
+.secondary {
+    background: #fce7f3;
+    color: #be185d;
+}
+
+textarea {
+    width: 100%;
+    border: 2px solid #f9a8d4;
+    border-radius: 15px;
+    padding: 13px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+    margin: 12px 0;
+    outline: none;
+}
+
+.progress {
+    height: 6px;
+    background: #fce7f3;
+    border-radius: 20px;
+    margin-bottom: 22px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    width: 10%;
+    background: #ec4899;
+    transition: width 0.5s;
+}
+
+.floating {
+    position: fixed;
+    bottom: -40px;
+    animation: floatUp 8s linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.17); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div class="card" id="s1">
+
+    <div class="heart">💗</div>
+
+    <p class="small">A little something made with love</p>
+
+    <h1>Hey Tanmeet! 🥹</h1>
+
+    <p>
+        Before I ask you something important,
+        I want you to take a little journey with me.
+    </p>
+
+    <p>
+        A journey through some feelings,
+        some memories and a question
+        I've been wanting to ask you.
+    </p>
+
+    <h2>Are you ready? 💌</h2>
+
+    <button class="primary" onclick="next(2)">
+        Let's Begin ❤️
+    </button>
+
+</div>
+
+
+<!-- MEMORY QUESTION -->
+
+<div class="card hidden" id="s2">
+
+    <div class="progress">
+        <div class="bar" style="width:20%"></div>
+    </div>
+
+    <div class="heart">🌸</div>
+
+    <h1>Let's go back in time...</h1>
+
+    <h2>Do you remember the day we first met? 🥹</h2>
+
+    <p>
+        That day might have seemed like an ordinary day,
+        but look at where that little beginning
+        has brought us.
+    </p>
+
+    <p>
+        I wonder what was going through your mind
+        when we first started talking.
+    </p>
+
+    <textarea id="memory"
+    placeholder="Tell me what you remember about that day..."></textarea>
+
+    <button class="primary" onclick="next(3)">
+        Let's go ahead 💗
+    </button>
+
+</div>
+
+
+<!-- THE BEGINNING -->
+
+<div class="card hidden" id="s3">
+
+    <div class="progress">
+        <div class="bar" style="width:35%"></div>
+    </div>
+
+    <div class="heart">🦋</div>
+
+    <h1>And then...</h1>
+
+    <p>
+        Slowly, those conversations became
+        something I started looking forward to.
+    </p>
+
+    <p>
+        Your messages started making my days better.
+        Your presence started becoming important.
+        And without even realizing it,
+        you became someone very special to me.
+    </p>
+
+    <p>
+        Isn't it beautiful how one person
+        can make such a difference? ❤️
+    </p>
+
+    <button class="primary" onclick="next(4)">
+        There's more... 🥹
+    </button>
+
+</div>
+
+
+<!-- HER IMPORTANCE -->
+
+<div class="card hidden" id="s4">
+
+    <div class="progress">
+        <div class="bar" style="width:50%"></div>
+    </div>
+
+    <div class="heart">💕</div>
+
+    <h1>Can I tell you something?</h1>
+
+    <p>
+        I don't need a perfect day to be happy.
+        Sometimes, just talking to you
+        is enough to make my day special.
+    </p>
+
+    <p>
+        I love our little conversations,
+        our silly moments and even
+        the smallest things we share.
+    </p>
+
+    <p>
+        And I hope you know how much
+        you mean to me, Tanmeet.
+    </p>
+
+    <button class="primary" onclick="next(5)">
+        Tell me more ❤️
+    </button>
+
+</div>
+
+
+<!-- ONLY LOVE QUESTION -->
+
+<div class="card hidden" id="s5">
+
+    <div class="progress">
+        <div class="bar" style="width:65%"></div>
+    </div>
+
+    <div class="heart">🌷</div>
+
+    <h1>Now I have a question...</h1>
+
+    <p>
+        Life is full of people,
+        but sometimes you meet one person
+        who makes you want to give
+        your very best.
+    </p>
+
+    <p>
+        Someone you want to choose,
+        not just today, but again and again.
+    </p>
+
+    <h2>
+        Would you let me make you
+        my one and only love? ❤️
+    </h2>
+
+    <p>
+        Someone I can care for,
+        respect, support and make
+        beautiful memories with?
+    </p>
+
+    <button class="primary" onclick="next(6)">
+        Yes, let's see what happens 💗
+    </button>
+
+</div>
+
+
+<!-- BUILD UP -->
+
+<div class="card hidden" id="s6">
+
+    <div class="progress">
+        <div class="bar" style="width:80%"></div>
+    </div>
+
+    <div class="heart">💌</div>
+
+    <h1>Tanmeet, listen...</h1>
+
+    <p>
+        I know no relationship is perfect.
+        There will be happy days,
+        difficult days and unexpected moments.
+    </p>
+
+    <p>
+        But I don't want perfection.
+        I want honesty, trust, respect,
+        laughter and someone with whom
+        I can be myself.
+    </p>
+
+    <p>
+        And if you feel the same,
+        I'd really love to start this
+        beautiful journey with you.
+    </p>
+
+    <button class="primary" onclick="next(7)">
+        One last question... 🥹
+    </button>
+
+</div>
+
+
+<!-- THE PROPOSAL -->
+
+<div class="card hidden" id="s7">
+
+    <div class="progress">
+        <div class="bar" style="width:100%"></div>
+    </div>
+
+    <div class="heart">❤️</div>
+
+    <p class="small">This is the moment...</p>
+
+    <h1>Dear Tanmeet,</h1>
+
+    <p>
+        From the day we met to all
+        the little moments we've shared,
+        you have become someone
+        I genuinely cherish.
+    </p>
+
+    <p>
+        I don't know what the future holds,
+        but I would love to discover it
+        together, one beautiful day at a time.
+    </p>
+
+    <h1 style="font-size:32px">
+        Will you accept my proposal? 💍
+    </h1>
+
+    <p>
+        No matter what your answer is,
+        I want you to be comfortable
+        and honest with me. ❤️
+    </p>
+
+    <button class="primary" onclick="next(8)">
+        YES! ❤️
+    </button>
+
+    <button class="secondary" onclick="next(9)">
+        I need some time 🌷
+    </button>
+
+    <button class="secondary" onclick="next(10)">
+        I don't feel the same 💗
+    </button>
+
+</div>
+
+
+<!-- YES ENDING -->
+
+<div class="card hidden" id="s8">
+
+    <div class="heart">😭❤️</div>
+
+    <h1>YOU SAID YES!!</h1>
+
+    <p>
+        Tanmeet, you just made this
+        moment unforgettable.
+    </p>
+
+    <p>
+        Here's to our little world,
+        our silly conversations,
+        our beautiful memories
+        and everything that lies ahead.
+    </p>
+
+    <h1>I'm so happy! 💗</h1>
+
+    <p>
+        Let's make this journey
+        a beautiful one, together.
+    </p>
+
+    <div class="heart">💞</div>
+
+</div>
+
+
+<!-- TIME ENDING -->
+
+<div class="card hidden" id="s9">
+
+    <div class="heart">🌷</div>
+
+    <h1>Take Your Time</h1>
+
+    <p>
+        That's completely okay, Tanmeet.
+    </p>
+
+    <p>
+        I don't want you to feel rushed.
+        Your feelings matter to me,
+        and I want you to be comfortable
+        with your decision.
+    </p>
+
+    <h2>Sending you lots of love 💗</h2>
+
+</div>
+
+
+<!-- NO ENDING -->
+
+<div class="card hidden" id="s10">
+
+    <div class="heart">🌸</div>
+
+    <h1>Thank You for Being Honest</h1>
+
+    <p>
+        I respect your feelings, Tanmeet.
+    </p>
+
+    <p>
+        Thank you for taking the time
+        to read my little surprise.
+        I genuinely wish you happiness.
+    </p>
+
+    <h2>Take care ❤️</h2>
+
+</div>
+
+
+<script>
+
+function next(number) {
+
+    for (let i = 1; i <= 10; i++) {
+        document.getElementById("s" + i)
+        .classList.add("hidden");
+    }
+
+    document.getElementById("s" + number)
+    .classList.remove("hidden");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    if (number === 8) {
+        celebrate();
+    }
+}
+
+function createHeart() {
+
+    let heart = document.createElement("div");
+
+    heart.innerHTML = ["💗","💕","❤️","🌸"]
+    [Math.floor(Math.random() * 4)];
+
+    heart.className = "floating";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = "25px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 800);
+
+function celebrate() {
+    for (let i = 0; i < 45; i++) {
+        setTimeout(createHeart, i * 120);
+    }
+}
+
+</script>
+
+</body>
+</html>
